@@ -1,0 +1,385 @@
+Id: 4
+ExeStack:
+(StringType varf;(varf = test.in;(openRFile(varf);(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf)))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+StringType varf
+(varf = test.in;(openRFile(varf);(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+StringType varf
+(varf = test.in;(openRFile(varf);(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(varf = test.in;(openRFile(varf);(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))))))
+SymTable:
+varf --> 
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(varf = test.in;(openRFile(varf);(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))))))
+SymTable:
+varf --> 
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+varf = test.in
+(openRFile(varf);(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf)))))))
+SymTable:
+varf --> 
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+varf = test.in
+(openRFile(varf);(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf)))))))
+SymTable:
+varf --> 
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(openRFile(varf);(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf)))))))
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(openRFile(varf);(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf)))))))
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+openRFile(varf)
+(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))))
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+openRFile(varf)
+(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))))
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))))
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(Int varc;(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))))
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+Int varc
+(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf)))))
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+Int varc
+(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf)))))
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf)))))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(readRFile(varfvarc);(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf)))))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+readRFile(varfvarc)
+(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+readRFile(varfvarc)
+(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(print(varc);(readRFile(varfvarc);(print(varc);closeRFile(varf))))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+print(varc)
+(readRFile(varfvarc);(print(varc);closeRFile(varf)))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+print(varc)
+(readRFile(varfvarc);(print(varc);closeRFile(varf)))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(readRFile(varfvarc);(print(varc);closeRFile(varf)))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+0
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(readRFile(varfvarc);(print(varc);closeRFile(varf)))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+0
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+readRFile(varfvarc)
+(print(varc);closeRFile(varf))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+0
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+readRFile(varfvarc)
+(print(varc);closeRFile(varf))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+0
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(print(varc);closeRFile(varf))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+0
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+(print(varc);closeRFile(varf))
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+0
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+print(varc)
+closeRFile(varf)
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+0
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+print(varc)
+closeRFile(varf)
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+0
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+closeRFile(varf)
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+0
+0
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+closeRFile(varf)
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+0
+0
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 4
+ExeStack:
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+0
+0
+FileTable:
+Heap:
+----------------------------------------
+
